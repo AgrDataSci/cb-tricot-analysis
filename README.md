@@ -10,11 +10,11 @@ Click here to access the course webpage <https://agrdatasci.github.io/cb-tricot-
 
 ## Provenance
 
-Kauê de Sousa developed this course in 2021 while employed at the University of Inland Norway (INN), Department of Agricultural Sciences, Hamar, Norway, and seconded to Bioversity International (Digital Inclusion, Alliance of Bioversity International and CIAT). It was updated in 2024 and 2025. In December 2026 its content moved, as background material, to the Analyse track of the [Experimental Design Workshop](https://github.com/AgrDataSci/tricot-workshop), whose [`PROVENANCE.md`](https://github.com/AgrDataSci/tricot-workshop/blob/main/PROVENANCE.md) records what came from this course and what was developed new.
+Kauê de Sousa developed this course in 2021 while employed at the University of Inland Norway (INN), Department of Agricultural Sciences, Hamar, Norway, and seconded to Bioversity International (Digital Inclusion, Alliance of Bioversity International and CIAT). It was updated in 2024 and 2025. In December 2026 its content moved, as background material, to the Analyse track of the [Experimental Design Workshop](https://github.com/AgrDataSci/tricot-workshop), whose [`PROVENANCE.md`](https://github.com/AgrDataSci/tricot-workshop/blob/main/PROVENANCE.md) records the teaching it builds on and the work done there.
 
 ## Licence
 
-The course text, slides, scripts and lecture materials by Kauê de Sousa are under [CC BY 4.0](LICENSE). Credit them as below.
+Kauê de Sousa holds the rights to the course as academic work. The course text, slides, scripts and lecture materials are under [CC BY 4.0](LICENSE). Credit them as below.
 
 > de Sousa K (2021). Analysis of experimental data from decentralized trials supported by citizen science. Course materials. University of Inland Norway and Bioversity International. https://github.com/AgrDataSci/cb-tricot-analysis
 
