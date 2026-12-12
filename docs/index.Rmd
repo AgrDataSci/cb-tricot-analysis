@@ -8,6 +8,8 @@ output: html_document
 
 -----
 
+> **This course is archived.** Its content now lives in the Analyse track of the [Experimental Design Workshop](https://agrdatasci.github.io/tricot-workshop/#analyse), sessions 20 to 24, with current packages, R and Python, and hands-on work on the use cases of [maniva](https://github.com/AgrDataSci/maniva). The materials below stay online for reference. They use earlier versions of gosset and ClimMobTools.
+
 Welcome to the course "Analysis of experimental data from decentralized trials supported by citizen science". The aim of this course is that you learn the principles to analyse the ranking data generated through the triadic comparison of technologies (tricot) approach data.  
 
 ## How this course works
